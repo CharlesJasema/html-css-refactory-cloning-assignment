@@ -1,0 +1,62 @@
+.navbar {
+  padding: 20px 0;
+  background: gray;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navinner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.navlink {
+  display: flex;
+  gap: 25px;
+}
+.navlink a {
+  color: black;
+  font-weight: 900;
+  text-decoration: none;
+}
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5)),
+    url("https://refactory.academy/wp-content/uploads/2025/08/0G2A8223-1536x1024.jpg")
+      center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding-bottom: 60px;
+}
+.hero-content {
+  padding-top: 20%;
+  text-align: center;
+  position: relative;
+}
+.hero h1 {
+  font-size: 50px;
+  font-weight: 700;
+  color: white;
+}
+.hero p {
+  font-size: 30px;
+  color: white;
+  font-weight: 300;
+}
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  border-radius: 8px;
+  margin: 6px;
+  text-decoration: none;
+}
