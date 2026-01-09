@@ -1,62 +1,172 @@
-.navbar {
-  padding: 20px 0;
-  background: gray;
-  position: fixed;
-  width: 100%;
-  z-index: 1000;
+/* ================= RESET & VARIABLES ================= */
+
+/* CSS variables for colors and fonts */
+:root {
+    --primary-green: #C0D72F;
+    --primary-purple: #7A3E76;
+    --dark-blue: #002B49;
+    --footer-bg: #1A0B2E;
+    --text-dark: #333;
+    --text-light: #fff;
+    --text-grey: #666;
+    --font-main: 'Poppins', sans-serif;
 }
 
-.navinner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+/* Global body styles */
+body {
+    font-family: var(--font-main);
+    color: var(--text-dark);
+    background-color: #f9f9f9;
+    line-height: 1.6;
+}
+
+/* Anchor tag defaults */
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+/* Remove bullets */
+ul {
+    list-style: none;
+}
+
+/* ================= LAYOUT UTILITIES ================= */
 
 .container {
-  width: 90%;
-  max-width: 1000px;
-  margin: 0 auto;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
 }
 
-.navlink {
-  display: flex;
-  gap: 25px;
+.section {
+    padding: 80px 0;
 }
-.navlink a {
-  color: black;
-  font-weight: 900;
-  text-decoration: none;
+
+.flex-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
 }
-.hero {
-  height: 100vh;
-  background: linear-gradient(rgba(0, 0, 0, 0.5)),
-    url("https://refactory.academy/wp-content/uploads/2025/08/0G2A8223-1536x1024.jpg")
-      center/cover no-repeat;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  padding-bottom: 60px;
-}
-.hero-content {
-  padding-top: 20%;
-  text-align: center;
-  position: relative;
-}
-.hero h1 {
-  font-size: 50px;
-  font-weight: 700;
-  color: white;
-}
-.hero p {
-  font-size: 30px;
-  color: white;
-  font-weight: 300;
-}
+
+/* ================= BUTTONS ================= */
+
 .btn {
-  display: inline-block;
-  padding: 15px 30px;
-  border-radius: 8px;
-  margin: 6px;
-  text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.btn-purple {
+    background-color: var(--primary-purple);
+    color: #fff;
+}
+
+.btn-green {
+    background-color: var(--primary-green);
+    color: #fff;
+}
+
+.btn-green-sm {
+    background-color: var(--primary-green);
+    padding: 10px 20px;
+    font-size: 13px;
+    color: #fff;
+}
+
+.btn-white {
+    background-color: #fff;
+    color: var(--text-dark);
+}
+
+/* Hover animation */
+.btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* ================= HERO SECTION ================= */
+
+.header-hero {
+    background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url('https://refactory.academy/wp-content/uploads/2025/08/MASH6802.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+/* ================= STATS SECTION ================= */
+
+.stats-section {
+    background-color: var(--dark-blue);
+    color: white;
+    padding: 80px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: linear-gradient(to right, #1A0B2E, #2E1A47);
+    color: white;
+    padding-top: 60px;
+}
+
+.footer-grid {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    /* Hide nav links on small screens (can be improved with JS menu) */
+    .nav-links {
+        display: none;
+    }
+
+    .flex-row {
+        flex-direction: column;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
 }

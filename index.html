@@ -1,49 +1,254 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+    <!-- Character encoding -->
     <meta charset="UTF-8">
+
+    <!-- Ensures proper responsiveness on mobile devices -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="style.css" rel="stylesheet">
-    <title>Document</title>
+
+    <!-- Page title shown on browser tab -->
+    <title>Refactory Academy Clone</title>
+
+    <!-- Main custom stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome for icons (search, arrows, social icons, etc.) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Font: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
-<!-- body -->
-
 <body>
-    <!-- navigation bar -->
-    <header class="navbar">
-        <div class="container navinner">
+
+    <!-- ================= HEADER / HERO SECTION ================= -->
+    <!-- Contains navigation bar and main hero message -->
+    <header class="header-hero">
+
+        <!-- Navigation bar -->
+        <nav class="navbar">
+
+            <!-- Logo text -->
             <div class="logo">
-
-                <img width="100" height="40"
-                    src="https://refactory.academy/wp-content/uploads/2025/07/Refactory-Logo.png" alt="refactory logo">
+                refactory<span class="logo-accent">/</span>
             </div>
-            <!-- navigation link -->
 
-            <nav class="navlink">
-                <a href="#">About Us</a>
-                <a href="#">Courses</a>
-                <a href="#">Financial Aid</a>
-                <a href="#">Tech Talent</a>
-            </nav>
+            <!-- Navigation links -->
+            <ul class="nav-links">
+                <li><a href="#">About Us <i class="fas fa-chevron-down"></i></a></li>
+                <li><a href="#">Courses <i class="fas fa-chevron-down"></i></a></li>
+                <li><a href="#">Financial Aid <i class="fas fa-chevron-down"></i></a></li>
+                <li><a href="#">Tech Talent</a></li>
+                <li><a href="#">Partnerships</a></li>
+                <li><a href="#">Stories</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
 
+            <!-- Search icon button -->
+            <div class="search-icon">
+                <i class="fas fa-search"></i>
+            </div>
+        </nav>
+
+        <!-- Hero main content -->
+        <div class="hero-content">
+            <h1>Transforming Africa's Tech Talent for the Future</h1>
+            <p>Tech programs by and for the Tech Industry</p>
+
+            <!-- Call-to-action buttons -->
+            <div class="hero-buttons">
+                <a href="#" class="btn btn-purple">Partner with us →</a>
+                <a href="#" class="btn btn-green">Explore Programs →</a>
+                <a href="#" class="btn btn-white">Hire Talent →</a>
+            </div>
+        </div>
+
+        <!-- Accessibility icon (visual indicator only) -->
+        <div class="access-icon">
+            <i class="fas fa-universal-access"></i>
         </div>
     </header>
-    <!-- hero section -->
-    <section class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <!-- heading -->
-            <h1>Transforming Africa’s Tech Talent for the Future</h1>
-            <p>Tech programs by and for the Tech Industry</p>
-            <!-- buttons -->
-            <div class="hero-buttons">
-                <a class="btn purple" href="#">Partner with Us</a>
-                <a class="btn yello" href="#">Explore Programmes</a>
-                <a class="btn white" href="#">Hire Talent</a>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="section about-section">
+        <div class="container flex-row">
+
+            <!-- Text description -->
+            <div class="text-content">
+                <h3 class="brand-title">Refactory Academy</h3>
+                <h2 class="section-subtitle">
+                    Empowering Uganda's Next Generation of Tech Talent
+                </h2>
+
+                <p>
+                    Refactory is a software-skilling academy addressing the need to
+                    produce skilled software developers in Uganda today.
+                </p>
+
+                <p>
+                    The academy blends in-demand technical skills with essential soft skills.
+                </p>
+
+                <a href="#" class="btn btn-green">Learn more →</a>
+            </div>
+
+            <!-- Image showing teamwork / learning environment -->
+            <div class="image-content">
+                <img 
+                    src="https://refactory.academy/wp-content/uploads/2025/08/0G2A8223-2048x1365.jpg"
+                    alt="Refactory Team"
+                >
             </div>
         </div>
     </section>
-</body>
 
+    <!-- ================= COURSES SECTION ================= -->
+    <section class="section courses-section">
+        <div class="container">
+
+            <!-- Section heading -->
+            <div class="center-heading">
+                <span class="small-title">Start Your Dream Career!</span>
+                <h2>Explore Featured Courses</h2>
+            </div>
+
+            <!-- Courses grid -->
+            <div class="courses-grid">
+
+                <!-- Course card 1 -->
+                <div class="course-card">
+                    <img src="https://refactory.academy/wp-content/uploads/2025/08/MAL_6149-1024x682.jpg"
+                         alt="Foundational Courses">
+                    <div class="card-body">
+                        <h3>Foundational Courses</h3>
+                        <p>Build essential skills required for advanced tech learning.</p>
+                        <a href="#" class="btn btn-green-sm">Learn more</a>
+                    </div>
+                </div>
+
+                <!-- Course card 2 -->
+                <div class="course-card">
+                    <img src="https://refactory.academy/wp-content/uploads/2025/09/MAL_6245-1024x682.jpg"
+                         alt="Apprenticeship Course">
+                    <div class="card-body">
+                        <h3>Apprenticeship Course</h3>
+                        <p>Hands-on industry training with mentorship.</p>
+                        <a href="#" class="btn btn-green-sm">Learn more</a>
+                    </div>
+                </div>
+
+                <!-- Course card 3 -->
+                <div class="course-card">
+                    <img src="https://refactory.academy/wp-content/uploads/2025/07/MAL_6484-1024x682.jpeg"
+                         alt="Advanced Courses">
+                    <div class="card-body">
+                        <h3>Advanced Courses</h3>
+                        <p>Develop mastery in high-demand technology fields.</p>
+                        <a href="#" class="btn btn-green-sm">Learn more</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= STATS SECTION ================= -->
+    <section class="stats-section">
+        <div class="container flex-row">
+
+            <!-- Image collage -->
+            <div class="stats-images">
+                <div class="collage-placeholder">
+                    <img src="https://refactory.academy/wp-content/uploads/2025/08/The-Digital-Solutions-Expo-2025-304.jpg"
+                         alt="Students Collage">
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="stats-data">
+                <h3>Refactory's Success!</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h2>814+</h2>
+                        <p>Graduates</p>
+                    </div>
+                    <div class="stat-item">
+                        <h2>91%</h2>
+                        <p>Employment rates</p>
+                    </div>
+                    <div class="stat-item">
+                        <h2>95%</h2>
+                        <p>Student satisfaction rate</p>
+                    </div>
+                    <div class="stat-item">
+                        <h2>3000+</h2>
+                        <p>People impacted</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="container footer-grid">
+
+            <!-- Brand info -->
+            <div class="footer-col brand-col">
+                <div class="logo">refactory<span class="logo-accent">/</span></div>
+                <p>
+                    Refactory is a tech-skilling academy shaping industry-ready talent.
+                </p>
+
+                <!-- Social media icons -->
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Resources -->
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Stories</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact details -->
+            <div class="footer-col">
+                <h4>Get in touch</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +256 (0) 393254046</li>
+                    <li><i class="fab fa-whatsapp"></i> +256 (0) 759243109</li>
+                    <li><i class="fas fa-envelope"></i> partnerships@refactory.academy</li>
+                    <li><i class="fas fa-envelope"></i> study@refactory.academy</li>
+                </ul>
+            </div>
+
+            <!-- Location -->
+            <div class="footer-col">
+                <h4>Visit us</h4>
+                <p>
+                    Refactory Academy, 2nd Floor, Clarke International University, Muyenga
+                </p>
+                <a href="#" class="location-link">Location</a>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>&copy; 2025 Refactory. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
 </html>
